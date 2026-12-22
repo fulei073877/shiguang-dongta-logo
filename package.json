@@ -1,0 +1,14 @@
+{
+  "name": "shiguang-dynamic-logo-maker",
+  "displayName": "拾光动态 Logo 制作工具 · 逐笔落墨书写",
+  "version": "1.1.0",
+  "private": true,
+  "description": "纯前端逐笔落墨动态 Logo 制作工具，生成可独立播放的单文件 SVG",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "edgeone": {
+    "framework": "static",
+    "outputDirectory": "."
+  }
+}
